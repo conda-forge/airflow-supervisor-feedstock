@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-supervisor
-  version: "1.13.4"
+  version: "1.13.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/airflow-supervisor/airflow_supervisor-${{ version }}.tar.gz
-  sha256: af0dc20c2916cc725aa8d72474859ff7783ef331bffd137d5ca914d8ac82f32c
+  sha256: 486814e9613e15f6f5a0fd016c02d7fefd5381d5f2a5a3ed27d00d7b1234b448
 
 build:
   number: 0
