@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-supervisor
-  version: "1.13.5"
+  version: "1.13.6"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/airflow-supervisor/airflow_supervisor-${{ version }}.tar.gz
-  sha256: 486814e9613e15f6f5a0fd016c02d7fefd5381d5f2a5a3ed27d00d7b1234b448
+  sha256: 692a55bc200c8c033c76645505a02f26df39b35a786b8f1ff4fa5beacb5f4701
 
 build:
   number: 0
@@ -26,7 +26,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - airflow-ha >=1.6.5,<1.7
-    - airflow-pydantic >=1.7.0,<1.8
+    - airflow-pydantic >=1.7.0,<1.9
     - jinja2 >=3
     - supervisor-pydantic >=1.5.1,<1.6
 
